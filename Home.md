@@ -1,4 +1,4 @@
-# Welcome to the Def's Long Term Survival mod wiki!
+# Welcome to the Def's Long Term Survival wiki!
 All changes the mod introduces are listed on this page. Items with (TODO) will be implemented in the future.
 ***
 
