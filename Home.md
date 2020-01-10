@@ -48,3 +48,8 @@ DefbeatCZ
 ## Metalwork Expansion
 * Added possibility to Scrap most metallic items in the world (except for the components below).
 * Added possibility to Forge basic metallic components from scrap. These are: Metal Sheets (Large and Small), Metal Bar, Metal Pipe, Nails, Wire and Barbed Wire.
+
+## More Foraging Options
+* Wild Nuts (Skill Req: 3) and Onions (Skill Req: 4)
+* Honeycombs (Skill Req: 5)
+* Birch Bark and Pine Cones (Skill Req: 0)
