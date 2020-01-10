@@ -25,12 +25,15 @@ DefbeatCZ
 ## Food Expansion
 * Added possibility to Dry food. There are 5 separate categories: Meat, Vegetable, Fruit, Mushroom, Herbs, each one following its own process and drying time. 
 * Added new Spices: Fruit, Mushroom and Herbs Seasonings.
-* Added new Hot Drink components: Herbal and Fruit Tea.
+* Added new Hot Drink components: Herbal, Fruit and Birch Bark Tea.
+* Foraged Nuts can be Mashed into Butter or Flour, making them renewable.
+* Wild Honey extracted from foraged honeycombs can be used instead of Vanilla Honey.
 
 ## Simple Chemistry
 * Added process for wood burning, resulting in Charcoal and Wood Gas (Propane Replacement). Propane tank now become Empty Tank when depleted.
 * Added process for Lighter Fluid. Vanilla Lighters now become depleted when used up and can be filled again.
 * Added process for Potassium Salt production from Wood Ash. Potassium salt is used as Vanilla Salt replacement.
+* Added process for extracting Pine Tar from Pine Cones.
 
 ## Tailoring Expansion
 * Cloth and Denim Fragments can now be recycled, resulting in Recycled Thread.
