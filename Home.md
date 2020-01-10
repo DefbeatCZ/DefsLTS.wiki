@@ -34,6 +34,7 @@ DefbeatCZ
 * Added process for Lighter Fluid. Vanilla Lighters now become depleted when used up and can be filled again.
 * Added process for Potassium Salt production from Wood Ash. Potassium salt is used as Vanilla Salt replacement.
 * Added process for extracting Pine Tar from Pine Cones.
+* Added process for making Wood Glue. Vanilla Glue and Wood Glue now leaves empty bottles which can be refilled.
 
 ## Tailoring Expansion
 * Cloth and Denim Fragments can now be recycled, resulting in Recycled Thread.
