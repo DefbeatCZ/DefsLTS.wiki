@@ -57,3 +57,18 @@ DefbeatCZ
 * Wild Nuts (Skill Req: 3) and Onions (Skill Req: 4)
 * Honeycombs (Skill Req: 5)
 * Birch Bark and Pine Cones (Skill Req: 0)
+
+## TODO ITEMS
+* Pickling Vegetables (Real pickles, not what is implemented in Vanilla)
+* Fermentation process - Yeast cultivation, making berry wine, mead, vinegar
+* Considering stones can be Limestone chunks, add production of plaster and concrete. Plaster is good as is and concrete will be used for advanced constructions.
+* Make cellar ISO object, not just item on the ground.
+* Well project along with the cellar
+* Few more forage-ables (just for variety, some food and herbs).
+* Adding replacement for smokes 
+* Process for crystallized honey as sugar replacement
+* Homemade mint - either just sweets or with herbal filling as "compressed" version so there is no need to stand and consume 30 violets one after another ... Maybe with healing properties based on the herbs used
+* I like idea of HDPE recycling as it will turn junk into valuable junk :). No clear vision or usage yet
+* One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
+
+* After all above is done, make baseline and create nice wiki with pics, recipes and so on
