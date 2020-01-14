@@ -21,6 +21,8 @@ DefbeatCZ
 * All Skill Books and most Magazines are renamed so they are properly sorted in the inventory screen.
 * All dead zombie can now drop more items from: Junk Food, Simple Weapons, Simple Mats (Duct Tape !).
 * Book, Comic Book, Newspaper and Magazine now changes to Used Literature after read. It can be used as fuel/firestarter.
+* PeanutButter, Vinegar, Coffee2 and Honey now changes to EmptyJar when depleted. Added recipes to empty them.
+* New recipe to empty Gas can so it can be reused for something else.
 
 ## Food Expansion
 * Added possibility to Dry food. There are 5 separate categories: Meat, Vegetable, Fruit, Mushroom, Herbs, each one following its own process and drying time. 
