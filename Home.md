@@ -29,7 +29,7 @@ DefbeatCZ
 * Added new Spices: Fruit, Mushroom and Herbs Seasonings.
 * Added new Hot Drink components: Herbal, Fruit and Birch Bark Tea.
 * Foraged Nuts can be Mashed into Butter or Flour, making them renewable.
-* Wild Honey extracted from foraged honeycombs can be used instead of Vanilla Honey.
+* Wild Honey extracted from foraged honeycombs can be used instead of Vanilla Honey. Process for crystallized honey as sugar replacement
 
 ## Simple Chemistry
 * Added process for wood burning, resulting in Charcoal and Wood Gas (Propane Replacement). Propane tank now become Empty Tank when depleted.
@@ -68,11 +68,10 @@ DefbeatCZ
 * Well project along with the cellar
 * Few more forage-ables (just for variety, some food and herbs).
 * Adding replacement for smokes 
-* Process for crystallized honey as sugar replacement
+
 * Homemade mint - either just sweets or with herbal filling as "compressed" version so there is no need to stand and consume 30 violets one after another ... Maybe with healing properties based on the herbs used
 * I like idea of HDPE recycling as it will turn junk into valuable junk :). No clear vision or usage yet
 * One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
 * Briquettes - one just for fire and second for use with wood burner (will remove the Lighter Fluid dependency cycle, but require resources in the process)
 * New process for distillation - using some good Moonshine to produce disinfectant, or just to chug it :)
-
 * After all above is done, make baseline and create nice wiki with pics, recipes and so on
