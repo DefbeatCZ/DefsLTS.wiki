@@ -13,15 +13,7 @@ DefbeatCZ
 * Added possibility to clean Empty Gas Can so they can be used to store water.
 * Increased all car trunks by x4.
 
-## Workbooks
-* Added lootable DYI workbooks - books that allow practicing (skill grind), using some resources in the process. There are books for Carpentry, Electricity, Metalwork and Tailoring.
-
 ## QoL Changes
-* Added possibility to butcher corpses. Resulting flesh can be composted.
-* All Skill Books and most Magazines are renamed so they are properly sorted in the inventory screen.
-* All dead zombie can now drop more items from: Junk Food, Simple Weapons, Simple Mats (Duct Tape !).
-* Book, Comic Book, Newspaper and Magazine now changes to Used Literature after read. It can be used as fuel/firestarter.
-* PeanutButter, Vinegar, Coffee2 and Honey now changes to EmptyJar when depleted. Added recipes to empty them.
 * New recipe to empty Gas can so it can be reused for something else.
 
 ## Food Expansion
@@ -38,9 +30,7 @@ DefbeatCZ
 * Added process for extracting Pine Tar from Pine Cones.
 * Added process for making Wood Glue. Vanilla Glue and Wood Glue now leaves empty bottles which can be refilled.
 
-## Tailoring Expansion
-* Cloth and Denim Fragments can now be recycled, resulting in Recycled Thread.
-* Recycled Thread can be used to weave Thread, Twine or Rope.
+
 
 ## Wooden Bats Production and Improvement
 * Vanilla wooden Baseball Bat can now be crafted.
@@ -51,14 +41,8 @@ DefbeatCZ
 ## Weapon Mending
 * Selected Weapons can now be renewed, using either replacement handle or sharpening stones. Please be aware that the renewal is not possible on broken items (repair it a bit first!).
 
-## Metalwork Expansion
-* Added possibility to Scrap most metallic items in the world (except for the components below).
-* Added possibility to Forge basic metallic components from scrap. These are: Metal Sheets (Large and Small), Metal Bar, Metal Pipe, Nails, Wire and Barbed Wire.
 
-## More Foraging Options
-* Wild Nuts (Skill Req: 3) and Onions (Skill Req: 4)
-* Honeycombs (Skill Req: 5)
-* Birch Bark and Pine Cones (Skill Req: 0)
+
 
 ## TODO ITEMS
 * Pickling Vegetables (Real pickles, not what is implemented in Vanilla)
@@ -66,7 +50,6 @@ DefbeatCZ
 * Considering stones can be Limestone chunks, add production of plaster and concrete. Plaster is good as is and concrete will be used for advanced constructions.
 * Make cellar ISO object, not just item on the ground.
 * Well project along with the cellar
-* Few more forage-ables (just for variety, some food and herbs).
 * Adding replacement for smokes 
 
 * Homemade mint - either just sweets or with herbal filling as "compressed" version so there is no need to stand and consume 30 violets one after another ... Maybe with healing properties based on the herbs used
