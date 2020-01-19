@@ -11,6 +11,9 @@ As Certain No.1 would say: "Live Long and Prosper" :)
 
 DefbeatCZ
 ***
+
+Following items are yet to be integrated into the new wiki
+
 ## Logistics
 * Added new recipes to pack/unpack most items relevant to this mod, or its topic in general.
 * Added Storage Cellar - multi-stage project that will have capacity of 500 when finished. Can not be moved.
@@ -20,13 +23,6 @@ DefbeatCZ
 ## QoL Changes
 * New recipe to empty Gas can so it can be reused for something else.
 
-## Food Expansion
-* Added possibility to Dry food. There are 5 separate categories: Meat, Vegetable, Fruit, Mushroom, Herbs, each one following its own process and drying time. 
-* Added new Spices: Fruit, Mushroom and Herbs Seasonings.
-* Added new Hot Drink components: Herbal, Fruit and Birch Bark Tea.
-* Foraged Nuts can be Mashed into Butter or Flour, making them renewable.
-* Wild Honey extracted from foraged honeycombs can be used instead of Vanilla Honey. Process for crystallized honey as sugar replacement
-
 ## Simple Chemistry
 * Added process for wood burning, resulting in Charcoal and Wood Gas (Propane Replacement). Propane tank now become Empty Tank when depleted.
 * Added process for Lighter Fluid. Vanilla Lighters now become depleted when used up and can be filled again.
@@ -34,31 +30,18 @@ DefbeatCZ
 * Added process for extracting Pine Tar from Pine Cones.
 * Added process for making Wood Glue. Vanilla Glue and Wood Glue now leaves empty bottles which can be refilled.
 
-
-
 ## Wooden Bats Production and Improvement
 * Vanilla wooden Baseball Bat can now be crafted.
 * Vanilla bat can be reinforced to improve its durability.
 * Reinforced Bats can be completed with Barbed Wire to increase damage.
 * Barbed Bats can be improved even further by putting nails into it. 
 
-## Weapon Mending
-* Selected Weapons can now be renewed, using either replacement handle or sharpening stones. Please be aware that the renewal is not possible on broken items (repair it a bit first!).
-
-
-
-
 ## TODO ITEMS
-* Pickling Vegetables (Real pickles, not what is implemented in Vanilla)
-* Fermentation process - Yeast cultivation, making berry wine, mead, vinegar
 * Considering stones can be Limestone chunks, add production of plaster and concrete. Plaster is good as is and concrete will be used for advanced constructions.
 * Make cellar ISO object, not just item on the ground.
 * Well project along with the cellar
 * Adding replacement for smokes 
-
-* Homemade mint - either just sweets or with herbal filling as "compressed" version so there is no need to stand and consume 30 violets one after another ... Maybe with healing properties based on the herbs used
 * I like idea of HDPE recycling as it will turn junk into valuable junk :). No clear vision or usage yet
 * One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
 * Briquettes - one just for fire and second for use with wood burner (will remove the Lighter Fluid dependency cycle, but require resources in the process)
-* New process for distillation - using some good Moonshine to produce disinfectant, or just to chug it :)
 * After all above is done, make baseline and create nice wiki with pics, recipes and so on
