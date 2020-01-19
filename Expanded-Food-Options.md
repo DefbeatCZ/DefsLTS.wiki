@@ -23,3 +23,20 @@ Foraged Honey Combs <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLT
 
 ## Mashed Nuts Butter and Flour
 Foraged Nuts <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Nuts.png"> can be processed to get Vanilla Butter or Flour.
+
+## Fermented Drinks and Vinegar
+Fermenting is a multi-stage process starting with preparation of Young Fruit Juice <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_FermentingYoung.png">. Let it process for some time and it will turn into Mature Fruit Juice <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_FermentingOld.png"> which is unusable on its own, but can be either distilled (see [Chemistry](https://github.com/DefbeatCZ/DefsLTS/wiki/Kitchen-Sink-Chemistry)) into Moonshine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Moonshine.png"> or left to process some more into Wine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_FermentingWine.png">. Wine needs to be filtered into Fruit Wine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_FruitWine.png"> or it will change to Vinegar <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_FermentingVinegar.png"> if left unattended. Vinegar can be used to replace Vanilla Vinegar and will not process any further.
+
+Fruit Wine is an alcoholic drink that can be consumed as is. Moonshine needs to be made into Moonshine Drinks <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_MoonshineDrink.png"> with some Herbs and a bit of Water.
+
+## Honey Candy
+There are 3 new candy types that can be crafted and used for their special effects. The effects are balanced against the Vanilla components they are derived from.
+
+|Pic|Candy|Resources|Effect|
+|---|---|---|---|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy2.png">|Fruits|Herbs and Fruit Bits|Hunger/Stress/Unhappiness|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy3.png">|Healing|Herbs Bits, Black Sage, Wild Garlic, Mallow|Pain/Flu/Infection|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy1.png">|Energy|Herbs Bits, Rosehips, Ginseng|Endurance/Fatigue|
+
+## Honey Bar With Nuts and Fruits
+The Honey Bar <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HoneyBar.png"> is the ultimate pinnacle of each survivalists diet. Containing Honey, Wild Nuts, Fruits and Sugar, this bar has enough calories and all diet components to sustain one person for several hours of hard labor.
