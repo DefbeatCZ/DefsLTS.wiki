@@ -1,3 +1,7 @@
+# Look Right at the menu. This page is a placeholder!
+
+
+
 # Welcome to the Def's Long Term Survival wiki!
 I have created this mod because I like the idea of long term base/survival, but feel limited by options currently provided in-game (the Project Zomboid is still awesome BTW). It may not be so great for players that prefer nomadic/scavenger style, as some of the mod mechanics are time-gated. E.g. using the Vanilla drying mechanics (towels), Dried Meat will take almost a week to get ready. Still, things like increased car trunk space or new weapon/tools mending may be useful. 
 
