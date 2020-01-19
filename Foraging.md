@@ -1,5 +1,6 @@
-All Items below are added to the loot tables used by Vanilla game to determine foraging bounty.
+## Foraged Items
 
+All Items below are added to the Vanilla foraging loot table. The only limitation in obtaining them is the foraging skill required.
 
 | Pic | Name | Min. Skill | Max. Found | Vanilla Class |
 |---  |---   |---         |---         |---            |
