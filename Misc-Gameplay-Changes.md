@@ -26,3 +26,5 @@ Several items now turn into empty container for later use or refill.
 <br>**Disinfectant:** Disinfectant changes to empty version when depleted. Can be refilled with Moonshine.
 <br>**Propane Tank:** Empty Propane Tanks can be filled with Wood Gas from Distillation.
 
+## Plaster Buckets
+Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png"> can be used with water and sand to mix plaster buckets.
