@@ -28,3 +28,12 @@ Several items now turn into empty container for later use or refill.
 
 ## Plaster Buckets
 Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png"> can be used with water and sand to mix plaster buckets.
+
+## Wooden Bats Crafting
+Vanilla Baseball Bat <img src="https://pzwiki.net/w/images/4/40/BaseballBat.png"> can be crafted from some base resources. Baseball Bat can be further upgraded in three steps as follows
+
+|From|To|Effect|
+|---|---|---|
+|Vanilla Bat|Hardened|Higher Maximum Condition and lowered Condition Degradation|
+|Hardened|Barbed|Slight increase of Damage and Critical Chance/Damage|
+|Barbed|Spiked|Further increase of Damage and Critical Chance/Damage|
