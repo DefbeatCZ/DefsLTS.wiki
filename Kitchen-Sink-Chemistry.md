@@ -27,6 +27,9 @@ Making mixture of Gas <img src="https://pzwiki.net/w/images/9/97/Petrol.png">, s
 ## Potassium Salt
 Clean Wood Ash can be dissolved in water. The resulting solution <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_SaltJarWet.png"> will dry into Potassium Salt <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_SaltJarDry.png"> which can be used as Vanilla Salt replacement.
 
+## Cleaning Liquid
+Wood Ash can be used with Quicklime and Pine Tar to create substitute for Vanilla Cleaning Liquid <img src="https://pzwiki.net/w/images/6/64/CleaningLiquid.png">. 
+
 ## Glue Mixture
 Pine Tar and Quicklime mixed in water will result into Glue Mixture <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_GlueMixture.png"> which can be used as a Wood Glue replacement.
 
