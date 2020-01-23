@@ -20,15 +20,6 @@ Following items are yet to be integrated into the new wiki
 * Added possibility to clean Empty Gas Can so they can be used to store water.
 * Increased all car trunks by x4.
 
-## QoL Changes
-* New recipe to empty Gas can so it can be reused for something else.
-
-## Wooden Bats Production and Improvement
-* Vanilla wooden Baseball Bat can now be crafted.
-* Vanilla bat can be reinforced to improve its durability.
-* Reinforced Bats can be completed with Barbed Wire to increase damage.
-* Barbed Bats can be improved even further by putting nails into it. 
-
 ## TODO ITEMS
 * Make cellar ISO object, not just item on the ground.
 * Well project along with the cellar
