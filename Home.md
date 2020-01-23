@@ -23,13 +23,6 @@ Following items are yet to be integrated into the new wiki
 ## QoL Changes
 * New recipe to empty Gas can so it can be reused for something else.
 
-## Simple Chemistry
-* Added process for wood burning, resulting in Charcoal and Wood Gas (Propane Replacement). Propane tank now become Empty Tank when depleted.
-* Added process for Lighter Fluid. Vanilla Lighters now become depleted when used up and can be filled again.
-* Added process for Potassium Salt production from Wood Ash. Potassium salt is used as Vanilla Salt replacement.
-* Added process for extracting Pine Tar from Pine Cones.
-* Added process for making Wood Glue. Vanilla Glue and Wood Glue now leaves empty bottles which can be refilled.
-
 ## Wooden Bats Production and Improvement
 * Vanilla wooden Baseball Bat can now be crafted.
 * Vanilla bat can be reinforced to improve its durability.
@@ -37,11 +30,9 @@ Following items are yet to be integrated into the new wiki
 * Barbed Bats can be improved even further by putting nails into it. 
 
 ## TODO ITEMS
-* Considering stones can be Limestone chunks, add production of plaster and concrete. Plaster is good as is and concrete will be used for advanced constructions.
 * Make cellar ISO object, not just item on the ground.
 * Well project along with the cellar
 * Adding replacement for smokes 
 * I like idea of HDPE recycling as it will turn junk into valuable junk :). No clear vision or usage yet
 * One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
-* Briquettes - one just for fire and second for use with wood burner (will remove the Lighter Fluid dependency cycle, but require resources in the process)
 * After all above is done, make baseline and create nice wiki with pics, recipes and so on
