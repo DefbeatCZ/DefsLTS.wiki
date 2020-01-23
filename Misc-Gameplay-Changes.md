@@ -25,6 +25,9 @@ Several items now turn into empty container for later use or refill.
 <br>**Adhesives:** Glue and Woodglue changes to Empty Glue Bottle <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_EmptyGlue.png">. Can be refilled with Glue Mixture (into Woodglue).
 <br>**Disinfectant:** Disinfectant changes to empty version when depleted. Can be refilled with Moonshine.
 <br>**Propane Tank:** Empty Propane Tanks can be filled with Wood Gas from Distillation.
+<br>**Chemical Container:** Cleaning Liquid turns into Chemical Container <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png"> when depleted.
+
+
 
 ## Plaster Buckets
 Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png"> can be used with water and sand to mix plaster buckets.
