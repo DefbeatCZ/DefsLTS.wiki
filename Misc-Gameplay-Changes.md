@@ -18,5 +18,11 @@ New recipe has been added for butchering corpse (held in inventory). Result is 3
 ## Used Literature
 Vanilla Book, Comic Book, Newspaper and Magazine now turn into Used Literature <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_UsedLiterature.png"> which can be used to start or sustain fires.
 
-## Empty Jars
-Vanilla Peanut Butter, Vinegar, Coffee and Honey now drop Empty Jar (Vanilla) <img src="https://pzwiki.net/w/images/4/42/Empty_Jar.png"> when depleted.
+## Empty Containers
+Several items now turn into empty container for later use or refill.
+<br>**Jars:** Vanilla Peanut Butter, Vinegar, Coffee and Honey turn into Empty Jar (Vanilla) <img src="https://pzwiki.net/w/images/4/42/Empty_Jar.png"> when depleted.
+<br>**Lighter:** Lighter changes to empty version when depleted. Can be refilled with Lighter Fluid.
+<br>**Adhesives:** Glue and Woodglue changes to Empty Glue Bottle <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_EmptyGlue.png">. Can be refilled with Glue Mixture (into Woodglue).
+<br>**Disinfectant:** Disinfectant changes to empty version when depleted. Can be refilled with Moonshine.
+<br>**Propane Tank:** Empty Propane Tanks can be filled with Wood Gas from Distillation.
+
