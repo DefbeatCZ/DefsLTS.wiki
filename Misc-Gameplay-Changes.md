@@ -27,7 +27,8 @@ Several items now turn into empty container for later use or refill.
 <br>**Propane Tank:** Empty Propane Tanks can be filled with Wood Gas from Distillation.
 <br>**Chemical Container:** Cleaning Liquid turns into Chemical Container <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png"> when depleted.
 
-
+## Water Can
+Vanilla Gas Cans can be cleaned with bleach and water to create Water Can <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_CanWater.png">. These are handy for storing or transport of water. Can be reclaimed back for gas if needed.
 
 ## Plaster Buckets
 Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png"> can be used with water and sand to mix plaster buckets.
