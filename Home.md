@@ -24,6 +24,5 @@ Following items are yet to be integrated into the new wiki
 * Make cellar ISO object, not just item on the ground.
 * Well project along with the cellar
 * Adding replacement for smokes 
-* I like idea of HDPE recycling as it will turn junk into valuable junk :). No clear vision or usage yet
 * One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
 * After all above is done, make baseline and create nice wiki with pics, recipes and so on
