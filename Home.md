@@ -17,8 +17,7 @@ Following items are yet to be integrated into the new wiki
 ## Logistics
 * Added new recipes to pack/unpack most items relevant to this mod, or its topic in general.
 * Added Storage Cellar - multi-stage project that will have capacity of 500 when finished. Can not be moved.
-* Added possibility to clean Empty Gas Can so they can be used to store water.
-* Increased all car trunks by x4.
+
 
 ## TODO ITEMS
 * Make cellar ISO object, not just item on the ground.
