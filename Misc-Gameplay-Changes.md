@@ -32,8 +32,8 @@ Several items now turn into empty container for later use or refill.
 ## Water Can
 Vanilla Gas Cans can be cleaned with bleach and water to create Water Can <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_CanWater.png">. These are handy for storing or transport of water. Can be reclaimed back for gas if needed.
 
-## Plaster Buckets
-Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png"> can be used with water and sand to mix plaster buckets.
+## Sand, Plaster and Concrete
+**Sand** can be created by crushing Gravel with Sledgehammer. **Plaster Bucket** is mixed from Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_QuickLime.png">, water and sand. **Concrete Bucket** is mixed from Quicklime, water, sand and gravel. 
 
 ## Wooden Bats Crafting
 Vanilla Baseball Bat <img src="https://pzwiki.net/w/images/4/40/BaseballBat.png"> can be crafted from some base resources. Baseball Bat can be further upgraded in three steps as follows
