@@ -40,5 +40,12 @@ All packed items have the same icon as its contents and are named the same follo
 |<img src="https://pzwiki.net/w/images/8/83/ElectronicsScrap.png">|Electronics Scrap|10|1.0|0.3|
 |<img src="https://pzwiki.net/w/images/4/46/ScrapMetal.png">|Scrap Metal|10|1.0|0.3|
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ScrapPlastic.png">|Scrap Plastic|10|1.0|0.3|
-
+|<img src="https://pzwiki.net/w/images/e/e0/Log.png">|Log|4|36|12|
+|<img src="https://pzwiki.net/w/images/0/0d/Plank.png">|Plank|10|30|5|
+|<img src="https://pzwiki.net/w/images/d/db/SheetMetal.png">|Metal Sheet|5|7.5|3.5|
+|<img src="https://pzwiki.net/w/images/1/14/MetalSheetSmall.png">|Small Metal Sheet|10|4.0|1.5|
+|<img src="https://pzwiki.net/w/images/b/bc/MetalTube.png">|Metal Pipe|5|5.0|1.5|
+|<img src="https://pzwiki.net/w/images/6/6c/MetalBar.png">|Metal Bar|5|7.5|3.5|
+|<img src="https://pzwiki.net/w/images/5/54/Doorhinge.png">|Door Hinge|10|3.0|0.9|
+|<img src="https://pzwiki.net/w/images/e/e2/DoorKnob.png">|Doorknob|10|5.0|1.5|
 
