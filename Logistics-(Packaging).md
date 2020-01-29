@@ -24,9 +24,19 @@ All packed items have the same icon as its contents and are named the same follo
 |<img src="https://pzwiki.net/w/images/0/0a/LemonGrass.png">|Lemon Grass|10|1.0|0.4|
 |<img src="https://pzwiki.net/w/images/8/81/PlantainPlantago.png">|Plantain|10|1.0|0.4|
 |<img src="https://pzwiki.net/w/images/6/63/WildGarlic.png">|Wild Garlic|10|1.0|0.4|
-
-
-
+|<img src="https://pzwiki.net/w/images/7/7d/RockSharpened.png">|Chipped Stone|5|1.5|0.8|
+|<img src="https://pzwiki.net/w/images/0/0b/Rock.png">|Stone|5|1.5|0.8|
+|<img src="https://pzwiki.net/w/images/e/ea/Branch.png">|Tree Branch|10|2.0|0.7|
+|<img src="https://pzwiki.net/w/images/7/76/Twigs.png">|Twigs|10|1.0|0.6|
+|<img src="https://pzwiki.net/w/images/d/d9/Cockroach.png">|Cockroach|10|1.0|0.1|
+|<img src="https://pzwiki.net/w/images/3/3d/Cricket.png">|Cricket|10|1.0|0.1|
+|<img src="https://pzwiki.net/w/images/f/fc/Grasshopper.png">|Grasshopper|10|1.0|0.1|
+|<img src="https://pzwiki.net/w/images/5/52/Worm.png">|Worm|20|0.2|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_WoodBits.png">|Wood Bits|5|1.5|0.7|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_WoodAsh.png">|Wood Ash|5|1.0|0.3|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_CharcoalPowder.png">|Charcoal Powder|5|1.0|0.3|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Limestone.png">|Limestone Chunks|5|2.5|1.0|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Briquette.png">|Briquette|10|5.0|3.0|
 
 
 
