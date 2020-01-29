@@ -1,23 +1,13 @@
-# Look Right at the menu. This page is a placeholder!
-
-
-
 # Welcome to the Def's Long Term Survival wiki!
 I have created this mod because I like the idea of long term base/survival, but feel limited by options currently provided in-game (the Project Zomboid is still awesome BTW). It may not be so great for players that prefer nomadic/scavenger style, as some of the mod mechanics are time-gated. E.g. using the Vanilla drying mechanics (towels), Dried Meat will take almost a week to get ready. Still, things like increased car trunk space or new weapon/tools mending may be useful. 
 
 Looking forward to any comments / recommendations I may get !
-
-As Certain No.1 would say: "Live Long and Prosper" :)
-
 DefbeatCZ
-***
 
-Following items are yet to be integrated into the new wiki
+## Mod Status
 
-
-
-## TODO ITEMS
-* Make cellar ISO object, not just item on the ground.
-* Well project along with the cellar
-* One or more re-balancing and Vanilla integration rounds to make sure the mod is in context with the game.
-* After all above is done, make baseline and create nice wiki with pics, recipes and so on
+|Item|Status|
+|---|---|
+|Code|Testing before next Steam release|
+|Wiki|Up to date with GIT|
+|Steam|Release 0.2 ([link](https://github.com/DefbeatCZ/DefsLTS/releases/tag/0.2))|
