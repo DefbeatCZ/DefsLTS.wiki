@@ -6,6 +6,6 @@ Using Recycled Thread, the following items can be weaved.
 
 |Pic|Item|Thread Cost|
 |---|---|---|
-|<img src="https://pzwiki.net/w/images/6/6b/Thread.png">|Thread|1|
+|<img src="https://pzwiki.net/w/images/6/6b/Thread.png">|Thread|2|
 |<img src="https://pzwiki.net/w/images/5/50/Twine.png">|Twine|5|
 |<img src="https://pzwiki.net/w/images/b/b4/Rope.png">|Rope|13|
