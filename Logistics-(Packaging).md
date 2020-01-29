@@ -37,6 +37,8 @@ All packed items have the same icon as its contents and are named the same follo
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_CharcoalPowder.png">|Charcoal Powder|5|1.0|0.3|
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Limestone.png">|Limestone Chunks|5|2.5|1.0|
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_Briquette.png">|Briquette|10|5.0|3.0|
-
+|<img src="https://pzwiki.net/w/images/8/83/ElectronicsScrap.png">|Electronics Scrap|10|1.0|0.3|
+|<img src="https://pzwiki.net/w/images/4/46/ScrapMetal.png">|Scrap Metal|10|1.0|0.3|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ScrapPlastic.png">|Scrap Plastic|10|1.0|0.3|
 
 
