@@ -15,7 +15,7 @@ All car trunks are 3 times bigger. The following table shows all the types.
 |VanSeatsTrunk2|20|60|
 
 ## Storage Box
-Storage Box <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png"> can be molded from Scrap Plastic <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ScrapPlastic.png"> (see [Metalworking](https://github.com/DefbeatCZ/DefsLTS/wiki/Expanded-Metalworking#plastic-molding)). Storage Box capacity is 20 and it does not provide any weight reduction. Its purpose is to allow better in-world storage and sorting.
+Storage Box <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png"> can be molded from Scrap Plastic <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ScrapPlastic.png"> (see [Metalworking](https://github.com/DefbeatCZ/DefsLTS/wiki/Expanded-Metal&Plastic-Working)). Storage Box capacity is 20 and it does not provide any weight reduction. Its purpose is to allow better in-world storage and sorting.
 
 Storage Box can be colored using Vanilla Crayons <img src="https://pzwiki.net/w/images/0/01/Crayons.png"> into one of the following variations. Colored box can be changed back to blank with Eraser <img src="https://pzwiki.net/w/images/9/94/Eraser.png">. **BEWARE:** Coloring/Removing Color will delete any items stored inside the box!
 
