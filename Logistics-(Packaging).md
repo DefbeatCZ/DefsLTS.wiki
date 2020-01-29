@@ -48,4 +48,15 @@ All packed items have the same icon as its contents and are named the same follo
 |<img src="https://pzwiki.net/w/images/6/6c/MetalBar.png">|Metal Bar|5|7.5|3.5|
 |<img src="https://pzwiki.net/w/images/5/54/Doorhinge.png">|Door Hinge|10|3.0|0.9|
 |<img src="https://pzwiki.net/w/images/e/e2/DoorKnob.png">|Doorknob|10|5.0|1.5|
-
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy2.png">|Honey Candy [Fruit]|10|0.5|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy3.png">|Honey Candy [Healing]|10|0.5|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HerbalCandy1.png">|Honey Candy [Energy]|10|0.5|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HoneyBar.png">|Honey Bar|10|1.0|0.3|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_DriedMeat.png">|Dried Meat|10|0.5|0.2|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_DriedVegetable.png">|Dried Vegetable|10|0.5|0.2|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_DriedFruit.png">|Dried Fruit|10|0.5|0.2|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_DriedHerbs.png">|Dried Herbs|10|0.5|0.2|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_DriedMushroom.png">|Dried Mushroom|10|0.5|0.2|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_TeaBirch.png">|Tea (Birch Bark)|10|0.5|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_TeaFruit.png">|Tea (Fruit)|10|0.5|0.1|
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_TeaHerbs.png">|Tea (Herbs)|10|0.5|0.1|
