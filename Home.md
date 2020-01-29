@@ -14,9 +14,6 @@ DefbeatCZ
 
 Following items are yet to be integrated into the new wiki
 
-## Logistics
-* Added new recipes to pack/unpack most items relevant to this mod, or its topic in general.
-* Added Storage Cellar - multi-stage project that will have capacity of 500 when finished. Can not be moved.
 
 
 ## TODO ITEMS
