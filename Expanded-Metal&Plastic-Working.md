@@ -22,9 +22,9 @@ The Plastic Scrap can be used to produce some useful items.
 
 |Pic|Item|Scrap Use|Blowtorch Use|Other|
 |---|---|---|---|---|
-|<img src="https://pzwiki.net/w/images/9/98/Tarp.png">|Tarp|12|2|Sheet|
-|<img src="https://pzwiki.net/w/images/8/8d/FishingTackle.png">|Fishing Tackle|4|2|Nails (3)|
-|<img src="https://pzwiki.net/w/images/2/26/Garbagebag.png">|Garbage Bag|3|2||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png">|Chemical Container|5|2||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png">|Storage Box|15|2||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ClingWrap.png">|Cling Wrap|5|2||
+|<img src="https://pzwiki.net/w/images/9/98/Tarp.png">|Tarp|7|5|Sheet|
+|<img src="https://pzwiki.net/w/images/8/8d/FishingTackle.png">|Fishing Tackle|2|1|Nails (3)|
+|<img src="https://pzwiki.net/w/images/2/26/Garbagebag.png">|Garbage Bag|2|2||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png">|Chemical Container|4|3||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png">|Storage Box|8|4||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ClingWrap.png">|Cling Wrap|5|4||
