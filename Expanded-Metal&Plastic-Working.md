@@ -27,3 +27,4 @@ The Plastic Scrap can be used to produce some useful items.
 |<img src="https://pzwiki.net/w/images/2/26/Garbagebag.png">|Garbage Bag|3|2||
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png">|Chemical Container|5|2||
 |<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png">|Storage Box|15|2||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ClingWrap.png">|Cling Wrap|5|2||
