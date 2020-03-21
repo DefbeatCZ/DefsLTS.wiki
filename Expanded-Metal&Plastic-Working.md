@@ -1,5 +1,5 @@
 ## Metal Scrapping
-Most metallic items in the game can be scrapped using Scrapping Saw <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_HackSaw2.png"> into Metal Scrap <img src="https://pzwiki.net/w/images/4/46/ScrapMetal.png">.
+Most metallic items in the game can be scrapped using Scrapping Saw <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_HackSaw2.png"> into Metal Scrap <img src="https://pzwiki.net/w/images/4/46/ScrapMetal.png">.
 
 ## Metal Forging
 Using Metal Scrap as primary resource, the following items can be produced.
