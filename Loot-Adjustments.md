@@ -44,8 +44,6 @@ Additional loot has been added into male and female zombie loot tables. For comp
 |<img src="https://pzwiki.net/w/images/0/02/Alcohol.png" width=32 height=32>|Disinfectant|0.01|
 |<img src="https://pzwiki.net/w/images/9/93/DuctTape.png" width=32 height=32>|Duct Tape|0.01|
 |<img src="https://pzwiki.net/w/images/d/d4/Glue.png" width=32 height=32>|Glue|0.01|
-|<img src="https://pzwiki.net/w/images/c/c4/Lighter.png" width=32 height=32>|Lighter|0.02|
-|<img src="https://pzwiki.net/w/images/a/aa/Matches.png" width=32 height=32>|Matches|0.02|
 |<img src="https://pzwiki.net/w/images/2/2f/RubberBand.png" width=32 height=32>|Rubber Band|0.02|
 |<img src="https://pzwiki.net/w/images/6/6f/Scotchtape.png" width=32 height=32>|Adhesive Tape|0.01|
 |<img src="https://pzwiki.net/w/images/0/06/Umbrella.png" width=32 height=32>|Umbrella|0.01|
