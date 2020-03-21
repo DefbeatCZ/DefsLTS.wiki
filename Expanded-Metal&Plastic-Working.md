@@ -15,7 +15,7 @@ Using Metal Scrap as primary resource, the following items can be produced.
 |<img src="https://pzwiki.net/w/images/6/6e/BarbedWire.png">|Barbed Wire|3|5|Wire (5 Units)|
 
 ## Plastic Scrapping
-Scrap Plastic <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ScrapPlastic.png"> can be obtained by cutting plastic items with Scrapping Saw.
+Scrap Plastic <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_ScrapPlastic.png"> can be obtained by cutting plastic items with Scrapping Saw.
 
 ## Plastic Molding
 Using Plastic Scrap as primary resource, the following items can be produced.
@@ -25,6 +25,6 @@ Using Plastic Scrap as primary resource, the following items can be produced.
 |<img src="https://pzwiki.net/w/images/9/98/Tarp.png">|Tarp|7|5|Sheet|
 |<img src="https://pzwiki.net/w/images/8/8d/FishingTackle.png">|Fishing Tackle|2|1|Nails (3)|
 |<img src="https://pzwiki.net/w/images/2/26/Garbagebag.png">|Garbage Bag|2|2||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ChemEmpty.png">|Chemical Container|4|3||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_BoxBlank.png">|Storage Box|8|4||
-|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_ClingWrap.png">|Cling Wrap|5|4||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_ChemEmpty.png">|Chemical Container|4|3||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_BoxBlank.png">|Storage Box|8|4||
+|<img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_ClingWrap.png">|Cling Wrap|5|4||
