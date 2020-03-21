@@ -10,4 +10,4 @@ DefbeatCZ
 |---|---|
 |Code|Steam release|
 |Wiki|Up to date|
-|Steam|Release 1.0 ([link](https://github.com/DefbeatCZ/DefsLTS/releases/tag/1.0))|
+|Steam|Release 1.0.1 ([link](https://github.com/DefbeatCZ/DefsLTS/releases/tag/1.0.1))|
