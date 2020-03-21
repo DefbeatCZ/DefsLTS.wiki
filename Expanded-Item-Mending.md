@@ -1,5 +1,5 @@
 ## Mending Components
-There are 2 new components used for mending of tools and weapons - Replacement Handle <img src="https://pzwiki.net/w/images/8/8b/Pickaxe_Handle.png"> and Sharpening Stone <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_SharpeningStone.png">.
+There are 2 new components used for mending of tools and weapons - Replacement Handle <img src="https://pzwiki.net/w/images/8/8b/Pickaxe_Handle.png"> and Sharpening Stone <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_SharpeningStone.png">.
 
 ## Item Renewal
 Using the components above, along with few more materials, following items can be restored to pristine condition. Please note that the renewed item must not be broken.
