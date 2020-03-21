@@ -1,5 +1,5 @@
 ## Cloth Recycling
-Clean Ripped Sheets <img src="https://pzwiki.net/w/images/3/34/Rag.png"> and Denim Strips <img src="https://pzwiki.net/w/images/9/99/DenimStrips.png"> can be recycled into Recycled Thread <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/media/textures/Item_RecycledThread.png">.
+Clean Ripped Sheets <img src="https://pzwiki.net/w/images/3/34/Rag.png"> and Denim Strips <img src="https://pzwiki.net/w/images/9/99/DenimStrips.png"> can be recycled into Recycled Thread <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_RecycledThread.png">.
 
 ## Simple Ropework
 Using Recycled Thread, the following items can be weaved.
