@@ -21,8 +21,8 @@ Yeast can be cultivated in a bowl of water from starting Yeast, Flour and Sugar.
 ## Extracting Wild Honey and Crystalized Sugar
 Foraged Honey Combs <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_HoneyComb.png"> can be processed to get Vanilla Honey or to crystalize into Vanilla Sugar.
 
-## Mashed Nuts Butter and Flour
-Foraged Nuts <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Nuts.png"> can be processed to get Vanilla Butter or Flour.
+## Mashed Nuts
+Foraged Nuts <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Nuts.png"> can be processed to get Vanilla Butter, Milk or Flour.
 
 ## Fermented Drinks and Vinegar
 Fermenting is a multi-stage process starting with preparation of Young Fruit Juice <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_FermentingYoung.png">. Let it process for some time and it will turn into Mature Fruit Juice <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_FermentingOld.png"> which is unusable on its own, but can be either distilled (see [Chemistry](https://github.com/DefbeatCZ/DefsLTS/wiki/Kitchen-Sink-Chemistry)) into Moonshine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Moonshine.png"> or left to process some more into Wine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_FermentingWine.png">. Wine needs to be filtered into Fruit Wine <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_FruitWine.png"> or it will change to Vinegar <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_FermentingVinegar.png"> if left unattended. Vinegar can be used to replace Vanilla Vinegar and will not process any further.
