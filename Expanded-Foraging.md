@@ -10,5 +10,5 @@ All Items below are added to the Vanilla foraging loot table. The only limitatio
 |![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_HoneyComb.png)|Honey Comb|5|2|berries|Making Honey and Sugar| 
 |![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_PineCone.png)|Pine Cone|0|2|forestGoods|Tar Extraction, Fire Fuel|
 |![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Tobacco.png)|Tobacco|6|2|berries|Rolling Homemade Cigarettes|
-|![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Nuts.png)|Wild Nuts|4|1|berries|Non-Perishable Food, Making Nut Butter and Flour|
+|![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_Nuts.png)|Wild Nuts|4|3|berries|Non-Perishable Food, Making Nut Butter and Flour|
 |![](https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_WildOnions.png)|Wild Onions|3|2|mushrooms|Vegetable Food|
