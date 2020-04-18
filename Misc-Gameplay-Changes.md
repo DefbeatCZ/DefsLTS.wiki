@@ -1,5 +1,5 @@
 ## Awesome DYI Workbooks
-There are 4 new books that can be [looted](https://github.com/DefbeatCZ/DefsLTS/wiki/Loot-Adjustments) in the world. Each workbook allows grinding skills from its respective category.
+There are 4 new books that can be looted in the world. Each workbook allows grinding skills from its respective category.
 
 |Workbook|Mats|Result|
 |---|---|---|
@@ -33,7 +33,7 @@ Several items now turn into empty container for later use or refill.
 Vanilla Gas Cans can be cleaned with bleach and water to create Water Can <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_CanWater.png">. These are handy for storing or transport of water. Can be reclaimed back for gas if needed.
 
 ## Sand, Plaster and Concrete
-**Sand** can be created by crushing Gravel with Sledgehammer. **Plaster Bucket** is mixed from Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_QuickLime.png">, water and sand. **Concrete Bucket** is mixed from Quicklime, water, sand and gravel. 
+**Sand** can be created by crushing Gravel with Sledgehammer. **Plaster Bucket** is mixed from Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_QuickLime.png">, water and sand. **Concrete Bucket** is mixed either from Quicklime, water, sand and gravel or using Vanilla bag. 
 
 ## Wooden Bats Crafting
 Vanilla Baseball Bat <img src="https://pzwiki.net/w/images/4/40/BaseballBat.png"> can be crafted from some base resources. Baseball Bat can be further upgraded in three steps as follows
