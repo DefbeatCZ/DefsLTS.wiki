@@ -1,6 +1,9 @@
 ## Mod Items Spawning
 World spawn has been added for Water Can <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_CanWater.png">, Lighter Fluid <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_LighterFluidCan.png"> and all DYI Workbooks (see [Link](https://github.com/DefbeatCZ/DefsLTS/wiki/Misc-Gameplay-Changes#awesome-dyi-workbooks)). Spawning places should be consistent with where one would expect them to be.
 
+## Mod Items Spawning
+Several new spawn options are added for Empty Jars <img src="https://pzwiki.net/w/images/4/42/Empty_Jar.png"> and their boxed version <img src="https://pzwiki.net/w/images/0/08/JarBox.png">.
+
 ## Vanilla Zombies
 Additional loot has been added into male and female zombie loot tables. For comparison, Vanilla chance of dropping Digital Watch is 0.9.
 
