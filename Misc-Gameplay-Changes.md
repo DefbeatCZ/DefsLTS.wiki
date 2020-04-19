@@ -18,6 +18,9 @@ New recipe has been added for butchering corpse (held in inventory). Result is 3
 ## Used Literature
 Vanilla Book, Comic Book, Newspaper and Magazine now turn into Used Literature <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_UsedLiterature.png"> which can be used to start or sustain fires.
 
+## Using Cologne to Sterilize Rags
+When in short of any safe sterilization, players can use Vanilla cologne <img src="https://pzwiki.net/w/images/2/29/Cologne.png"> to sterilize one Clean Rag.
+
 ## Empty Containers
 Several items now turn into empty container for later use or refill.
 
