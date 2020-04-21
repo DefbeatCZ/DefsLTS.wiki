@@ -49,5 +49,4 @@ Additional loot has been added into male and female zombie loot tables. For comp
 |<img src="https://pzwiki.net/w/images/d/d4/Glue.png" width=32 height=32>|Glue|0.01|
 |<img src="https://pzwiki.net/w/images/2/2f/RubberBand.png" width=32 height=32>|Rubber Band|0.02|
 |<img src="https://pzwiki.net/w/images/6/6f/Scotchtape.png" width=32 height=32>|Adhesive Tape|0.01|
-|<img src="https://pzwiki.net/w/images/0/06/Umbrella.png" width=32 height=32>|Umbrella|0.01|
 |<img src="https://pzwiki.net/w/images/7/7a/VideoGame.png" width=32 height=32>|Video Game|0.01|
