@@ -38,6 +38,9 @@ Vanilla Gas Cans can be cleaned with bleach and water to create Water Can <img s
 ## Sand, Plaster and Concrete
 **Sand** can be created by crushing Gravel with Sledgehammer. **Plaster Bucket** is mixed from Quicklime <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_QuickLime.png">, water and sand. **Concrete Bucket** is mixed either from Quicklime, water, sand and gravel or using Vanilla bag. 
 
+## Crafting Chemical Cells (Battery)
+Vanilla Battery <img src="https://pzwiki.net/w/images/6/6d/Battery.png"> replacement can be crafted in a form of a chemical cell using acidic environment with two metallic wires. It uses both Vanilla wire types, Vinegar and few other components.
+
 ## Wooden Bats Crafting
 Vanilla Baseball Bat <img src="https://pzwiki.net/w/images/4/40/BaseballBat.png"> can be crafted from some base resources. Baseball Bat can be further upgraded in three steps as follows
 
