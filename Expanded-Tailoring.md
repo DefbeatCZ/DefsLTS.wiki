@@ -17,3 +17,4 @@ These are added to expand on how useful tailoring can be
 - Tearing Sheet Rope to make Ripped Sheets
 - Tearing Dish Cloth/Towel to make Ripped Sheets
 - Making Tissues from either Ripped Sheets or Toilet Paper
+- Making Sand Bags from Sheets
