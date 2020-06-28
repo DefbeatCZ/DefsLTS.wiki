@@ -24,13 +24,13 @@ When in short of any safe sterilization, players can use Vanilla cologne <img sr
 ## Empty Containers
 Several items now turn into empty container for later use or refill.
 
-**Jars:** Vanilla Peanut Butter, Vinegar, Coffee and Honey turn into Empty Jar (Vanilla) <img src="https://pzwiki.net/w/images/4/42/Empty_Jar.png"> when depleted.
+**Jars:** Vanilla Marinara, Peanut Butter, Vinegar, Coffee and Honey turn into Empty Jar (Vanilla) <img src="https://pzwiki.net/w/images/4/42/Empty_Jar.png"> when depleted.
 
 **Lighter:** Lighter changes to empty version when depleted. Can be refilled with Lighter Fluid.
 
 **Propane Tank:** Empty Propane Tanks can be filled with Wood Gas from Distillation.
 
-**Chemical Container:** Cleaning Liquid, Glue, Woodglue and Disinfectant turns into Chemical Container <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_ChemEmpty.png"> when depleted. Empty containers can be refilled to create the original item or used while crafting mod specific chemicals.
+**Chemical Container:** Ketchup, Mustard, Cleaning Liquid, Glue, Woodglue and Disinfectant turns into Chemical Container <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_ChemEmpty.png"> when depleted. Empty containers can be refilled to create the original item or used while crafting mod specific chemicals.
 
 ## Water Can
 Vanilla Gas Cans can be cleaned with bleach and water to create Water Can <img src="https://raw.githubusercontent.com/DefbeatCZ/DefsLTS/master/Contents/mods/DefsLTS/media/textures/Item_CanWater.png">. These are handy for storing or transport of water. Can be reclaimed back for gas if needed.
