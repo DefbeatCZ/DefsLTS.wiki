@@ -8,6 +8,6 @@ DefbeatCZ
 
 |Item|Status|
 |---|---|
-|Code|1.1 Stable|
+|Code|1.1.A|
 |Wiki|Up to date|
-|Steam|Release 1.1 ([link](https://github.com/DefbeatCZ/DefsLTS/releases/tag/1.1))|
+|Steam|Release 1.1.A ([link](https://github.com/DefbeatCZ/DefsLTS/releases/tag/1.1.A))|
